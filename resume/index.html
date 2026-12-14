@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Vishwesh Naik</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome for LinkedIn, GitHub, LeetCode & UI icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">Vishwesh Naik</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Resume</a></li>
+      <li><a href="biodata.html">Bio-Data</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="theme-toggle" title="Toggle Theme"><i class="fa-solid fa-sun"></i></button>
+    </div>
+  </nav>
+
+  <main class="container fade-in">
+    <!-- Header / Profile Section -->
+    <header class="profile-header">
+      <div class="photo-wrapper">
+        <img id="profile-img" src="profile.jpeg" alt="Profile Photo" onerror="this.src='C:\\Users\\vishw\\Downloads\\profile.jpeg'" />
+        <label for="photo-upload" class="upload-overlay" title="Change Photo">
+          <i class="fa-solid fa-camera"></i> Change
+        </label>
+        <input type="file" id="photo-upload" accept="image/*" hidden />
+      </div>
+
+      <div class="profile-info">
+        <h1>Vishwesh Naik</h1>
+        <p class="subtitle">B.E. Engineering Student | Cloud, DevOps &amp; Java Backend</p>
+        <p class="contact-line">
+          <span><i class="fa-solid fa-location-dot"></i> Bengaluru, India</span>
+          <span><i class="fa-solid fa-envelope"></i> vishweshnaik333@gmail.com</span>
+          <span><i class="fa-solid fa-phone"></i> +91 9380979407</span>
+        </p>
+
+        <!-- Social & Coding Profiles -->
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/vishwesh-naik-527b96304/" target="_blank" rel="noopener" class="social-btn linkedin">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://github.com/Vishwesh2" target="_blank" rel="noopener" class="social-btn github">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+          <a href="https://leetcode.com/u/vishwesh_naik/" target="_blank" rel="noopener" class="social-btn leetcode">
+            <i class="fa-solid fa-code"></i> LeetCode
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Career Objective -->
+    <section class="card">
+      <h2><i class="fa-solid fa-bullseye"></i> Career Objective</h2>
+      <p>
+        Undergraduate engineering student focused on building scalable Java backend systems,
+        cloud-native infrastructure, and automated DevOps pipelines. Seeking opportunities to
+        apply strong Data Structures &amp; Algorithms fundamentals and full-stack project experience
+        to solve real-world engineering problems.
+      </p>
+    </section>
+
+    <!-- Education -->
+    <section class="card">
+      <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+      <article class="timeline-item">
+        <div class="item-header">
+          <h3>Bachelor of Engineering (B.E.)</h3>
+          <span class="date">2024 – 2028 (Expected)</span>
+        </div>
+        <p class="org">Bangalore Institute of Technology (BIT), Bengaluru</p>
+        <p>Relevant Coursework: Data Structures &amp; Algorithms, Operating Systems, Web Technologies, Artificial Intelligence.</p>
+      </article>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="card">
+      <h2><i class="fa-solid fa-laptop-code"></i> Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="tags">
+            <span>Java</span><span>Python</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Cloud &amp; DevOps</h4>
+          <div class="tags">
+            <span>Linux</span><span>Docker</span><span>Kubernetes</span><span>Google Cloud</span><span>Git &amp; GitHub</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Frameworks &amp; Tools</h4>
+          <div class="tags">
+            <span>React</span><span>jQuery</span><span>Spring Boot</span><span>VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="card">
+      <h2><i class="fa-solid fa-diagram-project"></i> Projects</h2>
+      <article class="timeline-item">
+        <div class="item-header">
+          <h3>VoteSutra — Decentralized Voting System</h3>
+          <span class="date">React, Vite, Cryptography</span>
+        </div>
+        <ul>
+          <li>Built a frontend web application featuring EPIC/OTP authentication and browser-side RSA keypair generation.</li>
+          <li>Implemented client-side vote signing and transparent ledger verification.</li>
+        </ul>
+      </article>
+
+      <article class="timeline-item">
+        <div class="item-header">
+          <h3>GreenBit — Soil Carbon Credit Estimator</h3>
+          <span class="date">Python, Streamlit, Satellite NDVI</span>
+        </div>
+        <ul>
+          <li>Designed a prototype estimating soil carbon sequestration and potential earnings for farmers using satellite datasets.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Achievements / Certifications -->
+    <section class="card">
+      <h2><i class="fa-solid fa-award"></i> Certifications &amp; Activities</h2>
+      <ul>
+        <li>Smart India Hackathon (SIH) Team Leader &amp; Finalist Presenter.</li>
+        <li>Google Student Ambassador — Led campus AI awareness workshops and student tech initiatives.</li>
+        <li>Google Cloud Skills Boost — Completed hands-on cloud engineering labs.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Vishwesh Naik. Built with HTML5, CSS3 &amp; jQuery.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

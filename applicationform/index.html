@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIT Online Application Registration</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <header class="college-header">
+    <div class="header-content">
+      <h1>Bangalore Institute of Technology</h1>
+      <p>K.R. Road, V.V. Puram, Bengaluru – 560004, Karnataka</p>
+      <span class="badge">Online Admission Registration Portal</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Application Form Section -->
+    <section id="formSection" class="card">
+      <h2 class="section-title">Student Application Form</h2>
+      <p class="subtitle">Fields marked with <span class="required">*</span> are mandatory.</p>
+
+      <form id="registrationForm" novalidate>
+        <!-- Personal Details -->
+        <fieldset>
+          <legend>1. Personal Details</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name <span class="required">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="As per 10th marks card" required>
+              <small class="error-msg"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="dob">Date of Birth <span class="required">*</span></label>
+              <input type="date" id="dob" name="dob" required>
+              <small class="error-msg"></small>
+            </div>
+
+            <div class="form-group">
+              <label>Gender <span class="required">*</span></label>
+              <div class="radio-group">
+                <label><input type="radio" name="gender" value="Male" required> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+              </div>
+              <small class="error-msg" id="genderError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="category">Category <span class="required">*</span></label>
+              <select id="category" name="category" required>
+                <option value="">-- Select Category --</option>
+                <option value="General Merit (GM)">General Merit (GM)</option>
+                <option value="OBC">OBC</option>
+                <option value="SC">SC</option>
+                <option value="ST">ST</option>
+                <option value="Other">Other</option>
+              </select>
+              <small class="error-msg"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="example@email.com" required>
+              <small class="error-msg"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Mobile Number <span class="required">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" maxlength="10" required>
+              <small class="error-msg"></small>
+            </div>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="address">Permanent Address <span class="required">*</span></label>
+            <textarea id="address" name="address" rows="3" placeholder="Enter complete residential address" required></textarea>
+            <small class="error-msg"></small>
+          </div>
+        </fieldset>
+
+        <!-- Academic Details -->
+        <fieldset>
+          <legend>2. Academic Details</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="tenthPercent">10th Percentage (%) <span class="required">*</span></label>
+              <input type="number" id="tenthPercent" name="tenthPercent" step="0.01" min="0" max="100" placeholder="e.g., 88.5" required>
+              <small class="error-msg"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="twelfthPercent">12th / PUC Percentage (%) <span class="required">*</span></label>
+              <input type="number" id="twelfthPercent" name="twelfthPercent" step="0.01" min="0" max="100" placeholder="e.g., 91.2" required>
+              <small class="error-msg"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="examType">Entrance Exam <span class="required">*</span></label>
+              <select id="examType" name="examType" required>
+                <option value="">-- Select Exam --</option>
+                <option value="KCET">KCET</option>
+                <option value="COMEDK">COMEDK</option>
+                <option value="Management Quota">Management Quota</option>
+              </select>
+              <small class="error-msg"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="examRank">Entrance Rank / Roll No. <span class="required">*</span></label>
+              <input type="text" id="examRank" name="examRank" placeholder="Enter rank or N/A" required>
+              <small class="error-msg"></small>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Course Preference -->
+        <fieldset>
+          <legend>3. Course Preference (B.E.)</legend>
+          <div class="form-group full-width">
+            <label for="branch">Preferred Branch <span class="required">*</span></label>
+            <select id="branch" name="branch" required>
+              <option value="">-- Select Engineering Branch --</option>
+              <option value="Computer Science & Engineering (CSE)">Computer Science & Engineering (CSE)</option>
+              <option value="Information Science & Engineering (ISE)">Information Science & Engineering (ISE)</option>
+              <option value="Artificial Intelligence & Machine Learning (AI & ML)">Artificial Intelligence & Machine Learning (AI & ML)</option>
+              <option value="CSE (Data Science)">CSE (Data Science)</option>
+              <option value="Electronics & Communication Engineering (ECE)">Electronics & Communication Engineering (ECE)</option>
+              <option value="Electrical & Electronics Engineering (EEE)">Electrical & Electronics Engineering (EEE)</option>
+              <option value="Mechanical Engineering">Mechanical Engineering</option>
+              <option value="Civil Engineering">Civil Engineering</option>
+            </select>
+            <small class="error-msg"></small>
+          </div>
+        </fieldset>
+
+        <!-- Declaration -->
+        <div class="declaration">
+          <label class="checkbox-label">
+            <input type="checkbox" id="declaration" required>
+            I hereby declare that all the information provided above is true and correct to the best of my knowledge.
+          </label>
+          <small class="error-msg" id="declarationError"></small>
+        </div>
+
+        <div class="btn-group">
+          <button type="submit" class="btn btn-primary">Submit Application</button>
+          <button type="reset" class="btn btn-secondary" id="resetBtn">Reset Form</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Formatted Output / Confirmation Slip Section -->
+    <section id="confirmationSection" class="card hidden">
+      <div class="success-banner">
+        <h2>Application Submitted Successfully</h2>
+        <p>Your online registration for Bangalore Institute of Technology has been recorded.</p>
+      </div>
+
+      <div class="slip-meta">
+        <div><strong>Application ID:</strong> <span id="outAppId"></span></div>
+        <div><strong>Submitted On:</strong> <span id="outTimestamp"></span></div>
+      </div>
+
+      <h3 class="slip-heading">Personal Information</h3>
+      <table class="output-table">
+        <tbody>
+          <tr><th>Full Name</th><td id="outFullName"></td></tr>
+          <tr><th>Date of Birth</th><td id="outDob"></td></tr>
+          <tr><th>Gender</th><td id="outGender"></td></tr>
+          <tr><th>Category</th><td id="outCategory"></td></tr>
+          <tr><th>Email Address</th><td id="outEmail"></td></tr>
+          <tr><th>Mobile Number</th><td id="outPhone"></td></tr>
+          <tr><th>Permanent Address</th><td id="outAddress"></td></tr>
+        </tbody>
+      </table>
+
+      <h3 class="slip-heading">Academic & Course Details</h3>
+      <table class="output-table">
+        <tbody>
+          <tr><th>10th Percentage</th><td id="outTenth"></td></tr>
+          <tr><th>12th / PUC Percentage</th><td id="outTwelfth"></td></tr>
+          <tr><th>Entrance Exam</th><td id="outExamType"></td></tr>
+          <tr><th>Entrance Rank / Roll No.</th><td id="outExamRank"></td></tr>
+          <tr><th>Preferred B.E. Branch</th><td id="outBranch"></td></tr>
+        </tbody>
+      </table>
+
+      <div class="btn-group no-print">
+        <button type="button" class="btn btn-primary" id="printBtn">Print / Save as PDF</button>
+        <button type="button" class="btn btn-secondary" id="newAppBtn">Submit Another Application</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="no-print">
+    <p>&copy; 2026 Bangalore Institute of Technology. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
